@@ -9,12 +9,12 @@ import AspirasiForm from '@/components/AspirasiForm';
 import HeroEmblem from '@/components/HeroEmblem';
 import LogoPhilosophy3D from '@/components/LogoPhilosophy3D';
 import BgDemaWatermark from '@/components/BgDemaWatermark';
-import { 
-  IconCompass, 
-  IconBook, 
-  IconBulb, 
-  IconNetwork, 
-  IconShield, 
+import {
+  IconCompass,
+  IconBook,
+  IconBulb,
+  IconNetwork,
+  IconShield,
   IconRocket,
   IconArrowRight,
   IconCheck
@@ -53,10 +53,10 @@ export default async function HomePage() {
 
         {/* V-Shaped Converging Neon Laser Ray SVG */}
         <div className="solane-v-beam-container" aria-hidden="true">
-          <svg 
-            className="solane-v-beam-svg" 
-            viewBox="0 0 1440 900" 
-            fill="none" 
+          <svg
+            className="solane-v-beam-svg"
+            viewBox="0 0 1440 900"
+            fill="none"
             preserveAspectRatio="none"
           >
             <defs>
@@ -86,20 +86,20 @@ export default async function HomePage() {
             </defs>
 
             {/* Glowing Neon Green Laser Ray V-Curve */}
-            <path 
+            <path
               className="solane-v-beam-glow"
-              d="M-40,240 C380,380 620,700 720,750 C820,700 1060,380 1480,240" 
-              stroke="url(#vBeamGradient)" 
-              strokeWidth="3.5" 
+              d="M-40,240 C380,380 620,700 720,750 C820,700 1060,380 1480,240"
+              stroke="url(#vBeamGradient)"
+              strokeWidth="3.5"
               filter="url(#vBeamGlow)"
             />
 
             {/* Core Bright Center Ray */}
-            <path 
+            <path
               className="solane-v-beam-core"
-              d="M-40,240 C380,380 620,700 720,750 C820,700 1060,380 1480,240" 
-              stroke="#ffffff" 
-              strokeWidth="1.2" 
+              d="M-40,240 C380,380 620,700 720,750 C820,700 1060,380 1480,240"
+              stroke="#ffffff"
+              strokeWidth="1.2"
               strokeOpacity="0.9"
             />
           </svg>
@@ -114,7 +114,7 @@ export default async function HomePage() {
 
           {/* Solane Main Headline */}
           <h1 className="solane-headline">
-            Mewujudkan <span className="glow-text-orange">inovasi sains</span> untuk aksi berdampak
+            Mewujudkan <span className="glow-text-orange">inovasi sains</span> untuk aksi yang berdampak
           </h1>
 
           {/* Subtitle */}
@@ -263,52 +263,52 @@ export default async function HomePage() {
               <div className="solane-bento-card" style={{ padding: '24px' }} data-reveal="right" data-reveal-delay="120">
                 <div className="solane-mockup-frame">
                   <div className="solane-mockup-halo" />
-                
-                {/* Mockup Top Header */}
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '20px', borderBottom: '1px solid rgba(255, 255, 255, 0.08)', paddingBottom: '14px' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                    <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#22c55e', boxShadow: '0 0 10px #22c55e' }} />
-                    <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#e2ede6' }}>DEMA Command Center</span>
-                  </div>
-                  <span style={{ fontSize: '0.72rem', color: '#4ade80', background: 'rgba(34, 197, 94, 0.1)', padding: '2px 8px', borderRadius: '99px', border: '1px solid rgba(34, 197, 94, 0.25)' }}>
-                    Live 2026/2027
-                  </span>
-                </div>
 
-                {/* Mockup Pills & Active Items */}
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
-                  <div style={{ background: 'rgba(255, 255, 255, 0.03)', border: '1px solid rgba(255, 255, 255, 0.07)', borderRadius: '12px', padding: '12px 14px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                      <span style={{ color: '#4ade80' }}><IconCheck size={16} /></span>
-                      <span style={{ fontSize: '0.85rem', color: '#ffffff', fontWeight: 600 }}>Science &amp; Tech Expo (STIX)</span>
+                  {/* Mockup Top Header */}
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '20px', borderBottom: '1px solid rgba(255, 255, 255, 0.08)', paddingBottom: '14px' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                      <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#22c55e', boxShadow: '0 0 10px #22c55e' }} />
+                      <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#e2ede6' }}>DEMA Command Center</span>
                     </div>
-                    <span style={{ fontSize: '0.75rem', color: '#8fa697' }}>1.500+ Pengunjung</span>
+                    <span style={{ fontSize: '0.72rem', color: '#4ade80', background: 'rgba(34, 197, 94, 0.1)', padding: '2px 8px', borderRadius: '99px', border: '1px solid rgba(34, 197, 94, 0.25)' }}>
+                      Live 2026/2027
+                    </span>
                   </div>
 
-                  <div style={{ background: 'rgba(255, 255, 255, 0.03)', border: '1px solid rgba(255, 255, 255, 0.07)', borderRadius: '12px', padding: '12px 14px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                      <span style={{ color: '#4ade80' }}><IconCheck size={16} /></span>
-                      <span style={{ fontSize: '0.85rem', color: '#ffffff', fontWeight: 600 }}>DEMA Mengabdi: Desa Digital</span>
+                  {/* Mockup Pills & Active Items */}
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+                    <div style={{ background: 'rgba(255, 255, 255, 0.03)', border: '1px solid rgba(255, 255, 255, 0.07)', borderRadius: '12px', padding: '12px 14px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                        <span style={{ color: '#4ade80' }}><IconCheck size={16} /></span>
+                        <span style={{ fontSize: '0.85rem', color: '#ffffff', fontWeight: 600 }}>Science &amp; Tech Expo (STIX)</span>
+                      </div>
+                      <span style={{ fontSize: '0.75rem', color: '#8fa697' }}>1.500+ Pengunjung</span>
                     </div>
-                    <span style={{ fontSize: '0.75rem', color: '#8fa697' }}>3 Desa Binaan</span>
+
+                    <div style={{ background: 'rgba(255, 255, 255, 0.03)', border: '1px solid rgba(255, 255, 255, 0.07)', borderRadius: '12px', padding: '12px 14px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                        <span style={{ color: '#4ade80' }}><IconCheck size={16} /></span>
+                        <span style={{ fontSize: '0.85rem', color: '#ffffff', fontWeight: 600 }}>DEMA Mengabdi: Desa Digital</span>
+                      </div>
+                      <span style={{ fontSize: '0.75rem', color: '#8fa697' }}>3 Desa Binaan</span>
+                    </div>
+
+                    <div style={{ background: 'rgba(255, 255, 255, 0.03)', border: '1px solid rgba(255, 255, 255, 0.07)', borderRadius: '12px', padding: '12px 14px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                        <span style={{ color: '#4ade80' }}><IconCheck size={16} /></span>
+                        <span style={{ fontSize: '0.85rem', color: '#ffffff', fontWeight: 600 }}>Advokasi UKT &amp; Kesejahteraan</span>
+                      </div>
+                      <span style={{ fontSize: '0.75rem', color: '#8fa697' }}>100% Ditindaklanjuti</span>
+                    </div>
                   </div>
 
-                  <div style={{ background: 'rgba(255, 255, 255, 0.03)', border: '1px solid rgba(255, 255, 255, 0.07)', borderRadius: '12px', padding: '12px 14px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                      <span style={{ color: '#4ade80' }}><IconCheck size={16} /></span>
-                      <span style={{ fontSize: '0.85rem', color: '#ffffff', fontWeight: 600 }}>Advokasi UKT &amp; Kesejahteraan</span>
-                    </div>
-                    <span style={{ fontSize: '0.75rem', color: '#8fa697' }}>100% Ditindaklanjuti</span>
+                  {/* Mockup Mini V-Beam at Bottom */}
+                  <div style={{ marginTop: '20px', textAlign: 'center' }}>
+                    <svg width="100%" height="40" viewBox="0 0 300 40" fill="none">
+                      <path d="M0,5 C75,10 120,35 150,38 C180,35 225,10 300,5" stroke="url(#vBeamGradient)" strokeWidth="2" filter="url(#vBeamGlow)" />
+                    </svg>
                   </div>
                 </div>
-
-                {/* Mockup Mini V-Beam at Bottom */}
-                <div style={{ marginTop: '20px', textAlign: 'center' }}>
-                  <svg width="100%" height="40" viewBox="0 0 300 40" fill="none">
-                    <path d="M0,5 C75,10 120,35 150,38 C180,35 225,10 300,5" stroke="url(#vBeamGradient)" strokeWidth="2" filter="url(#vBeamGlow)" />
-                  </svg>
-                </div>
-              </div>
               </div>
             </div>
           </div>
