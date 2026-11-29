@@ -703,14 +703,13 @@ button, input, textarea, select {
 .hero-emblem-wrapper {
   position: relative;
   z-index: 2;
-  width: 360px;
-  height: 360px;
-  background: var(--hero-card-bg);
-  backdrop-filter: blur(20px);
-  border-radius: 36px;
-  padding: 36px;
-  border: 1px solid var(--border-color);
-  box-shadow: var(--shadow-lg);
+  width: auto;
+  height: auto;
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+  border: none;
+  box-shadow: none;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -867,12 +866,12 @@ button, input, textarea, select {
 
 .hero-emblem-clickable {
   cursor: pointer !important;
-  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.4s ease, border-color 0.3s ease;
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 .hero-emblem-clickable:hover {
-  border-color: rgba(30, 107, 55, 0.5) !important;
-  box-shadow: 0 20px 45px rgba(30, 107, 55, 0.18), 0 0 30px rgba(224, 99, 31, 0.15) !important;
+  border-color: transparent;
+  box-shadow: none;
 }
 
 .emblem-click-prompt {
@@ -3002,9 +3001,9 @@ textarea.form-control {
     font-size: 0.95rem;
   }
   .hero-emblem-wrapper {
-    width: 280px;
-    height: 280px;
-    padding: 24px;
+    width: auto;
+    height: auto;
+    padding: 0;
   }
   .hero-emblem-img {
     width: 130px;
@@ -5097,9 +5096,9 @@ textarea.form-control {
 .solane-emblem-stage .hero-emblem-wrapper {
   background: transparent !important;
   border: none !important;
+  border-radius: 0 !important;
   box-shadow: none !important;
   backdrop-filter: none !important;
-  -webkit-backdrop-filter: none !important;
   width: auto !important;
   height: auto !important;
   padding: 0 !important;
@@ -5144,7 +5143,10 @@ textarea.form-control {
   height: 250px !important;
   background: transparent !important;
   border: none !important;
+  border-radius: 0 !important;
   box-shadow: none !important;
+  backdrop-filter: none !important;
+  overflow: visible !important;
 }
 
 /* Hide hover info on logo philosophy per user request */
