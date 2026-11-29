@@ -114,7 +114,7 @@ export default async function HomePage() {
 
           {/* Solane Main Headline */}
           <h1 className="solane-headline">
-            Mewujudkan <span className="glow-text-orange">inovasi sains</span> untuk aksi yang berdampak
+            Mewujudkan <span className="glow-text-orange">inovasi sains</span> untuk aksi yang <span className="glow-text-green">berdampak</span>
           </h1>
 
           {/* Subtitle */}
