@@ -107,9 +107,8 @@ export default async function HomePage() {
 
         {/* Hero Content */}
         <div className="solane-hero-content">
-          {/* Top 3D Floating Emblem with Halo */}
+          {/* Top 3D Floating Emblem */}
           <div className="solane-emblem-stage">
-            <div className="solane-emblem-halo" />
             <HeroEmblem />
           </div>
 

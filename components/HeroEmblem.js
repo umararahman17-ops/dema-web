@@ -165,24 +165,19 @@ export default function HeroEmblem() {
     };
   }, [is3D]);
 
-  // Extruded 3D slices for thickness
-  const extrudeSlices = [1, 2, 3, 4, 5, 6, 7];
+  // Dense subpixel-spaced core slices centered around z = 0 for seamless solid 3D body
+  const SLICE_COUNT = 32;
+  const CORE_SPAN = 14.4;
+  const extrudeSlices = Array.from({ length: SLICE_COUNT }, (_, idx) => {
+    const progress = idx / (SLICE_COUNT - 1); // 0 (back) -> 1 (front)
+    const z = (progress - 0.5) * CORE_SPAN;
+    const edgeShade = 0.52 + Math.sin(progress * Math.PI) * 0.08;
+    return { idx, z: Number(z.toFixed(2)), shade: Number(edgeShade.toFixed(2)) };
+  });
 
   return (
     <div className="hero-emblem-centerpiece">
       <div className="hero-visual-card">
-        {/* Dynamic Glow */}
-        <div
-          className="hero-emblem-glow"
-          style={{
-            background: is3D
-              ? 'radial-gradient(circle, rgba(224, 99, 31, 0.35) 0%, rgba(30, 107, 55, 0.3) 50%, transparent 75%)'
-              : previewHover
-              ? `radial-gradient(circle at ${previewTilt.glowX}% ${previewTilt.glowY}%, rgba(224, 99, 31, 0.4) 0%, rgba(30, 107, 55, 0.35) 50%, transparent 75%)`
-              : undefined
-          }}
-        />
-
         {!is3D ? (
           /* ================= TAMPILAN AWAL (2D ELEGAN + TILT) ================= */
           <div
@@ -203,11 +198,10 @@ export default function HeroEmblem() {
             {/* Logo Image */}
             <div className="emblem-img-container">
               <img src="/logo.png" alt="Emblem Resmi DEMA" className="hero-emblem-img" />
-              <div className="emblem-energy-ring"></div>
             </div>
           </div>
         ) : (
-          /* ================= TAMPILAN 3D MURNI (AUTO-ORBIT, TANPA BUTTON & TANPA TULISAN) ================= */
+          /* ================= TAMPILAN 3D PADAT (AUTO-ORBIT, TANPA LINGKARAN SINAR) ================= */
           <div
             className="hero-emblem-wrapper hero-emblem-3d-pure"
             onPointerDown={handlePointerDown}
@@ -223,29 +217,33 @@ export default function HeroEmblem() {
                 transform: `perspective(1200px) rotateX(${rotX}deg) rotateY(${rotY}deg)`
               }}
             >
-              {/* 3D Extruded Solid Rig */}
+              {/* Solid Dense 3D Extruded Rig */}
               <div className="emblem-3d-solid-rig">
-                {extrudeSlices.map((layer) => (
+                <div
+                  className="emblem-face-cap emblem-back-layer"
+                  style={{ transform: `translateZ(${-(CORE_SPAN * 0.5 + 0.35)}px) rotateY(180deg)` }}
+                >
+                  <img src="/logo.png" alt="" className="extrude-img" />
+                </div>
+
+                {extrudeSlices.map((slice) => (
                   <div
-                    key={layer}
+                    key={slice.idx}
                     className="emblem-extrude-layer"
                     style={{
-                      transform: `translateZ(${-layer * 3.5}px)`,
-                      filter: `brightness(${0.5 + layer * 0.06}) drop-shadow(0 0 1px rgba(0,0,0,0.6))`
+                      transform: `translateZ(${slice.z}px)`,
+                      filter: `brightness(${slice.shade}) saturate(0.88)`
                     }}
                   >
                     <img src="/logo.png" alt="" className="extrude-img" />
                   </div>
                 ))}
 
-                <div className="emblem-front-layer" style={{ transform: 'translateZ(1px)' }}>
+                <div
+                  className="emblem-face-cap emblem-front-layer"
+                  style={{ transform: `translateZ(${CORE_SPAN * 0.5 + 0.35}px)` }}
+                >
                   <img src="/logo.png" alt="DEMA Logo 3D" className="emblem-3d-main-img" />
-                  <div
-                    className="emblem-3d-specular"
-                    style={{
-                      background: `radial-gradient(circle at ${50 - rotY * 0.8}% ${50 - rotX * 0.8}%, rgba(255,255,255,0.45) 0%, rgba(255,255,255,0.05) 45%, transparent 70%)`
-                    }}
-                  />
                 </div>
               </div>
             </div>
